@@ -1,0 +1,41 @@
+{
+  "name": "@dsh-external/dsh-fetch-url",
+  "version": "0.0.1",
+  "description": "给 agent 提供 fetch_url 工具：在宿主进程内抓取任意 HTTP(S) 网页并返回标题+纯文本正文，绕开执行沙箱的 TLS 限制",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/types/index.d.ts",
+  "files": [
+    "lib"
+  ],
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "fetch",
+    "web",
+    "tool"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lttcnly/dsh-fetch-url.git"
+  },
+  "homepage": "https://github.com/lttcnly/dsh-fetch-url#readme",
+  "bugs": {
+    "url": "https://github.com/lttcnly/dsh-fetch-url/issues"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": ">=0.0.1-rc <2",
+    "@deepseek-ai/dsh-tools": ">=0.0.1-rc <2",
+    "cordis": ">=4.0.0-rc <5",
+    "schemastery": "^3.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.0"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}
